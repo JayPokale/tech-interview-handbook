@@ -31,7 +31,7 @@ function getPrice(amount) {
   if (amount >= 1 && amount <= 5) return '5';
   if (amount >= 6 && amount <= 10) return '4';
   if (amount >= 11 && amount <= 20) return '3';
-  if (amount > 21) return '2.5';
+  if (amount >= 21) return '2.5';
   return 'unknown price';
 }
 ```
